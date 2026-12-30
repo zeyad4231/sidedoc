@@ -1,0 +1,15 @@
+# Render Blueprint: one free web service built from the Dockerfile.
+services:
+  - type: web
+    name: sidedoc
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL # Neon connection string, entered when deploying
+        sync: false
