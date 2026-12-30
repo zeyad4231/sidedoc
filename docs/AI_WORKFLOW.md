@@ -20,7 +20,7 @@ I used Claude (Opus 5.6) in the Claude desktop app for planning, coding, testing
 | Reopening a document through the editor's default parser | Double and trailing spaces disappeared; found by comparing a document before and after refresh | Whitespace is now preserved |
 | Any outdated save is a conflict | If the reply to a successful save got lost, the retry would warn you about your own edit | A repeat of a save that already went through is accepted |
 
-ADD-YOUR-OWN: anything you changed after testing the app or reading the code.
+
 
 ## How it was verified
 
@@ -30,8 +30,9 @@ ADD-YOUR-OWN: anything you changed after testing the app or reading the code.
 - 4 autosave tests
 - A scripted two-user session in Chrome: formatting, refresh, sharing, role change, conflict, lost connection, removed access, import and delete
 - The Docker image, built and started in production mode
+- The same two-user session, repeated on the live site
 - Screenshots reviewed at desktop and phone widths
 
 **Done by me**
 
-ADD-YOUR-OWN: what you tested on the live site, on which browser, and what you found.
+I followed the README's two-minute tour myself and it worked. The live link timed out on my home network at first, although it loaded from other networks.

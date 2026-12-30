@@ -2,7 +2,7 @@
 
 A lightweight shared document editor: write with basic formatting, import files, and share with view or edit access.
 
-**Live app:** ADD-LIVE-URL-HERE
+**Live app:** https://sidedoc-64lz.onrender.com
 
 The free host sleeps when idle, so the first visit can take about a minute to load.
 

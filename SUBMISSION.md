@@ -4,7 +4,7 @@ AI-Native Full Stack Developer Assignment, Ajaia LLC
 
 ## Links
 
-- **Live app:** ADD-LIVE-URL-HERE (the first visit can take about a minute while the free host wakes up)
+- **Live app:** https://sidedoc-64lz.onrender.com (the first visit can take about a minute while the free host wakes up)
 - **Walkthrough video:** see `VIDEO_URL.txt`
 
 ## Test accounts
